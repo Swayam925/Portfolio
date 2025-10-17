@@ -1,0 +1,74 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f9;
+  color: #333;
+}
+
+nav {
+  background: #333;
+}
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 10px;
+}
+nav ul li {
+  margin: 0 12px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  display: inline-block;
+}
+nav ul li a:hover {
+  background: #3f51b5; /* royal blue hover */
+}
+
+header {
+  text-align: center;
+  padding: 50px 20px;
+  background: #3f51b5; /* royal blue header */
+  color: white;
+}
+.profile-pic {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px solid white;
+}
+
+section {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+section h2 {
+  color: #3f51b5; /* royal blue headings */
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #333;
+  color: white;
+  margin-top: 30px;
+}
+
+nav ul li a.active {
+  background: #3f51b5; /* active tab royal blue */
+}
+
+/* small responsive tweaks */
+@media (max-width: 600px) {
+  nav ul { flex-direction: column; align-items: center }
+  header { padding: 30px 10px }
+  .profile-pic { width: 100px; height: 100px }
+}
